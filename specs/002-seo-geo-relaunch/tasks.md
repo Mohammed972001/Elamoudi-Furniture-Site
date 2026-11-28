@@ -146,7 +146,7 @@ Nothing ships outside its release. Titles stay locked for 21 days.
 - [x] T047b [US4] *Shipped 11 Nov, commit be26ed5:* the main menu lists /carpets, parquet, vinyl, /furniture, grass and contact on every page (it had «المتجر» to mokite, grass, contact and about). Desktop leaves «الرئيسية» out to fit one line.
 - [x] T050 [US4] T036 for turky-mshager once its content lock ends on 18 Nov. Done 2026-11-18 (f48d0fb).
 - [x] T051 [US4] Add `answer`, `rooms` and `faq` to office-flooring (additions only). Shipped 19 Nov (5156ee9), with carpet and furniture products now under /carpets and /furniture in the breadcrumb (281616c).
-- [ ] T052 [US4] After the title locks end (24 Nov), read 2 weeks of data and retarget the /carpets and mokite titles if «محلات موكيت في الرياض» or «موكيت الرياض» still sit below page one. Fix the home H1 «تبدأمن» typo when its content lock ends on 18 Nov. H1 typo fixed 2026-11-18 (ccfd9da); title part still open.
+- [ ] T052 [US4] After the title locks end (24 Nov), read 2 weeks of data and retarget the /carpets and mokite titles if «محلات موكيت في الرياض» or «موكيت الرياض» still sit below page one. Fix the home H1 «تبدأمن» typo when its content lock ends on 18 Nov. H1 typo fixed 2026-11-18 (ccfd9da). /carpets title retargeted 2026-11-28 (8b88c4f); mokite title waits (content changed 28 Nov, «موكيت الرياض» already 8.7).
 
 ---
 
