@@ -15,14 +15,20 @@ import { articles } from "@/data/articles";
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.elamoudifurniture.com';
 
+const priceOf = (id: string) => productsDetails.find((p) => p.id === id)?.price;
+
+const homePrice = priceOf("mokite");
+const metaTitle = "محل موكيت في الرياض | أسعار الموكيت بالمتر وأنواعه مع التركيب";
+const metaDescription = `${homePrice ? `موكيت المنازل من ${homePrice} ريال للمتر` : "أسعار الموكيت بالمتر"}، وموكيت تركي مشجر وموكيت مساجد وبلاط موكيت مكاتب في الرياض. المعاينة والقياس مجانًا، والتركيب بالمتر.`;
+
 export const metadata: Metadata = {
-  title: "موكيت وسجاد الرياض — تشكيلة فاخرة مع التركيب",
-  description: "اكتشف أحدث تشكيلات الموكيت والسجاد الفاخر في الرياض من العمودي للمفروشات. توصيل وتركيب.",
-  keywords: ["موكيت", "سجاد", "موكيت الرياض", "سجاد الرياض", "موكيت مساجد", "موكيت تركي", "موكيت مشجر"],
+  title: metaTitle,
+  description: metaDescription,
+  keywords: ["موكيت", "سجاد", "موكيت الرياض", "محلات موكيت في الرياض", "اسعار الموكيت بالمتر", "موكيت مساجد", "موكيت تركي", "موكيت مشجر"],
   alternates: { canonical: "/carpets" },
   openGraph: {
-    title: "موكيت وسجاد الرياض — تشكيلة فاخرة | العمودي للمفروشات",
-    description: "أحدث تشكيلات الموكيت والسجاد الفاخر بأفضل الأسعار في الرياض. توصيل وتركيب.",
+    title: `${metaTitle} | العمودي للمفروشات`,
+    description: metaDescription,
     type: "website",
     url: `${baseUrl}/carpets`,
     locale: "ar_SA",
@@ -31,13 +37,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "موكيت وسجاد الرياض — العمودي للمفروشات",
-    description: "أحدث تشكيلات الموكيت والسجاد الفاخر بأفضل الأسعار في الرياض.",
+    title: `${metaTitle} | العمودي للمفروشات`,
+    description: metaDescription,
     images: ["/og/carpets.jpg"],
   },
 };
-
-const priceOf = (id: string) => productsDetails.find((p) => p.id === id)?.price;
 
 const TYPES = [
   {
