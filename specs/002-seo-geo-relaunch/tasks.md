@@ -127,7 +127,7 @@ Nothing ships outside its release. Titles stay locked for 21 days.
 **Independent test**: compare CTR on these queries for the 4 weeks before and after R3.
 
 - [x] T036 [US4] Add `answer`, `rooms` (majlis, bedroom, guest room) and `faq` (5 questions from «موكيت تركي», «موكيت مشجر», «الوان موكيت مشجر») to turky-mshager and water-resistant-carpet in `src/data/products.ts`. *turky-mshager via T050 (18 Nov). water-resistant-carpet 19 Nov (2cf6223): it is waterproof SPC parquet, so its spaces are bathroom, kitchen and dry rooms (→ parket), 5 FAQs, and the unverified anti-slip claim removed.*
-- [ ] T037 [US4] Write a new title and description for turky-mshager that names «موكيت تركي مشجر بالرياض» and the colours and patterns, and set `titleLockedUntil` 21 days out. Ships in R3.
+- [x] T037 [US4] *Shipped 28 Nov (34f5400): «موكيت تركي مشجر بالرياض | ألوان ونقشات للمجالس وغرف النوم», description from owner facts only; title locked to 19 Dec by the routine ledger.* Write a new title and description for turky-mshager that names «موكيت تركي مشجر بالرياض» and the colours and patterns, and set `titleLockedUntil` 21 days out. Ships in R3.
 - [x] T038 [US4] Write article 3, «الموكيت التركي المشجر: تختار اللون والنقشة إزاي لكل غرفة», in `src/data/articles/turkish-carpet-colours.ts`. Check it against alsurye «اختيار-سجاد-المجلس» with dupcheck. Shipped 19 Nov as `turkish-carpet-with-sofas.ts` (how to match the patterned carpet with the sofa or majlis, so it does not repeat the sister sites' colour article), b13c915. Pre-publish dupcheck against every sister-site page: 0%. geo-check 88 → 93.
 
 **Checkpoint**: the Turkish carpet page and its article are live and linked.
