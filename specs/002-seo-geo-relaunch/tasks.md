@@ -77,7 +77,7 @@ Nothing ships outside its release. Titles stay locked for 21 days.
   - `src/app/articles/[slug]/page.tsx` with `generateStaticParams`, `dynamicParams = false`, Article and Breadcrumb JSON-LD and a table of contents for more than 4 sections;
   - articles added to `src/app/sitemap.ts` and `src/app/llms.txt/route.ts`;
   - a nav link «مقالات» in `src/constants/navigation.ts`.
-- [ ] T021 [US1] Write article 1, «باركيه للحمامات والمطابخ: ينفع ولا لأ؟», in `src/data/articles/parquet-bathrooms-kitchens.ts`, following `contracts/content-contract.md`. Use the plan's content map row 1 for its queries and links. Run dupcheck (under 30%) before release. Ships in R3.
+- [x] T021 [US1] *Shipped 29 Nov (3f7e69b) as /articles/باركيه-للحمامات-والمطابخ; dupcheck under 30%.* Write article 1, «باركيه للحمامات والمطابخ: ينفع ولا لأ؟», in `src/data/articles/parquet-bathrooms-kitchens.ts`, following `contracts/content-contract.md`. Use the plan's content map row 1 for its queries and links. Run dupcheck (under 30%) before release. Ships in R3.
 - [ ] T022 [US1] Write article 4, «أنواع الفينيل للبيت…», in `src/data/articles/vinyl-types-home.ts`. Because it has the highest overlap risk, compare section by section with alsurye's «دليل-ارضيات-الفينيل-رول» before release. Ships in R6.
 - [ ] T023 [US1] Write article 5, «تركيب الباركيه والفينيل فوق السيراميك…», in `src/data/articles/over-tiles.ts`. Ships in R7.
 - [ ] T024 [US1] Add in-text links from parket, vinyl-roll and hospital-flooring to articles 1, 4 and 5 in `src/data/products.ts` once each is live.
