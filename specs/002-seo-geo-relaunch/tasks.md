@@ -180,6 +180,7 @@ Nothing ships outside its release. Titles stay locked for 21 days.
   and rendering.
 - **US5** needs T001 and runs all through the 12 weeks.
 - **Unplanned, 19 Nov:** article «تركيب الموكيت في الرياض» (456199e) for installation queries with no page («فني تركيب موكيت بالرياض», «سعر تركيب موكيت غرف النوم الرياض»).
+- **Opening-line test, 29 Nov (251f8f2):** ProductView shows `answer ?? description` under the H1, and the answers open with «نورّد …» and the «ال» form, where the old descriptions opened with the bare search phrase. artificial-grass lost «عشب صناعي» (8.1 → 13.3) three days after its answer shipped while «العشب الصناعي» rose, so its answer opens with «عشب صناعي» again (ledger elamoudi-2026-11-29-42). If «عشب صناعي» recovers by ~13 Dec, do the same after each lock ends: office-flooring «موكيت مكاتب» (from 3 Dec; 30.5 → 38), turky-mshager «موكيت تركي مشجر» (from 2 Dec), parket «أرضيات باركيه» (22 → 31; ad page with contacts, so reword the first clause only), water-resistant-carpet (from 3 Dec).
 - **Release order:** R1 = Phase 2 + T032; R2 = T016–T019; R3 = T020, T021, T035, T036, T037;
   R4 = T031, T034; R5 = T038; R6 = T022; R7 = T023; R8 = T033; R9–R10 = Phase 8.
 
