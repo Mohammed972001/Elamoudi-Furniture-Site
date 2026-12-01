@@ -36,11 +36,23 @@ export const BUSINESS = {
   facts: [
     { text: 'التركيب متاح ويُحسب بالمتر، وهو خدمة غير مجانية.', source: 'owner via the agency, 2026-10-27 and 2026-11-04' },
     { text: 'يوجد ضمان على التركيب.', source: 'owner via the agency, 2026-11-04' },
-    { text: 'التوصيل غير مجاني وتكلفته حسب المكان، والتسليم خلال 1 إلى 3 أيام.', source: 'owner via the agency, 2026-11-03 and 2026-11-09' },
+    { text: 'التوصيل غير مجاني: داخل الرياض يبدأ من 100 ريال، وخارج الرياض حسب المكان، والتسليم خلال 1 إلى 3 أيام.', source: 'owner via the agency, 2026-11-03 and 2026-11-09; the 100 SAR starting rate, the agency 2026-11-29' },
     { text: 'نبيع بالجملة للمساجد والشركات.', source: 'owner via the agency, 2026-11-04' },
     { text: 'المعاينة والقياس مجانًا داخل الرياض.', source: 'owner via the agency, 2026-11-04' },
     { text: 'تركيب الشقة العادية يستغرق يومًا، ولا يوجد حد أدنى للمساحة.', source: 'owner via the agency, 2026-11-04' },
   ],
+  /**
+   * Delivery for the product pages and their Offer: from 100 SAR inside Riyadh (the agency, 2026-11-29),
+   * elsewhere by location, delivered in 1 to 3 days (owner). Google's shipping data takes one rate per country
+   * (regions only in the US, Australia and Japan), so the Offer carries this starting rate for SA.
+   */
+  delivery: {
+    fromRiyals: 100,
+    days: { min: 1, max: 3 },
+    text: 'التوصيل داخل الرياض يبدأ من 100 ريال، وخارج الرياض حسب المكان، والتسليم خلال 1 إلى 3 أيام.',
+  },
+  /** Returns (the agency, 2026-11-29): not accepted. Shown under the price and stated in the Offer. */
+  returns: { accepted: false, text: 'الإرجاع غير متاح.' },
   /** Square PNG of the header mark (public/NavBar/NavbarIcone.svg), 512x512: the logo Google shows. */
   logo: '/images/logo.png',
 

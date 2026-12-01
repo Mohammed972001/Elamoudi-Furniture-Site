@@ -81,6 +81,12 @@ export default function ProductView({ product }: ProductViewProps) {
                   <span className="text-sm text-gray-600"> ريال للمتر المربع</span>
                 </p>
               )}
+              {/* The same delivery the Offer carries (BUSINESS.delivery). */}
+              {product.price !== undefined && (
+                <p className="mt-1 text-sm text-gray-600">
+                  {BUSINESS.delivery.text} {BUSINESS.returns.text}
+                </p>
+              )}
             </div>
 
             <div className="flex flex-wrap gap-x-4 gap-y-1.5 rounded-xl border border-green-200 bg-green-50 px-4 py-3">

@@ -132,6 +132,28 @@ export function ProductSchema({
                       price,
                       priceCurrency: 'SAR',
                       availability: 'https://schema.org/InStock',
+                      // Shown under the price on the page: from this rate inside Riyadh, in 1 to 3 days.
+                      shippingDetails: {
+                          '@type': 'OfferShippingDetails',
+                          shippingRate: { '@type': 'MonetaryAmount', value: BUSINESS.delivery.fromRiyals, currency: 'SAR' },
+                          shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'SA' },
+                          deliveryTime: {
+                              '@type': 'ShippingDeliveryTime',
+                              handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
+                              transitTime: {
+                                  '@type': 'QuantitativeValue',
+                                  minValue: BUSINESS.delivery.days.min,
+                                  maxValue: BUSINESS.delivery.days.max,
+                                  unitCode: 'DAY',
+                              },
+                          },
+                      },
+                      // Also shown under the price: returns are not accepted.
+                      hasMerchantReturnPolicy: {
+                          '@type': 'MerchantReturnPolicy',
+                          applicableCountry: 'SA',
+                          returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+                      },
                       seller: { '@id': BUSINESS.id },
                   },
               }
