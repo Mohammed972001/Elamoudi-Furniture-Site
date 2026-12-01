@@ -15,22 +15,25 @@ export interface Review {
 /** Admin-only view of a review: the reviewer's email is never shown publicly. */
 export type AdminReview = Review & { hidden: boolean; email: string | null };
 
-/** Product/service options a reviewer can pick — kept in sync with the catalogue. */
+/**
+ * Product/service options a reviewer can pick — kept in sync with the catalogue. Home lines come
+ * first, in this shop's own order (the sister site's list ran in the same order word for word).
+ */
 export const REVIEW_SERVICES = [
+  'موكيت منازل',
+  'موكيت تركي مشجر',
+  'كنب ومجالس',
+  'ستائر',
+  'باركيه',
+  'باركيه ضد الماء',
+  'فينيل رول',
+  'عشب صناعي',
+  'أرضيات فوم',
+  'ربل',
   'موكيت مساجد',
   'فينيل مساجد',
   'موكيت مكاتب',
-  'موكيت منازل',
-  'موكيت تركي مشجر',
-  'فينيل رول',
-  'باركيه',
-  'باركيه ضد الماء',
   'أرضيات مستشفيات',
-  'عشب صناعي',
-  'ربل',
-  'أرضيات فوم',
-  'كنب ومجالس',
-  'ستائر',
   'ديكور',
   'خدمة أخرى',
 ] as const;

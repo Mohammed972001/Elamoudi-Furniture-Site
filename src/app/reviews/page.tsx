@@ -128,7 +128,7 @@ export default async function ReviewsPage() {
           )}
 
           <section>
-            <h2 className="text-2xl font-bold text-primary mb-4 text-center">أضف تقييمك</h2>
+            <h2 className="text-2xl font-bold text-primary mb-4 text-center">اكتب تقييمك</h2>
             <ReviewForm />
           </section>
 

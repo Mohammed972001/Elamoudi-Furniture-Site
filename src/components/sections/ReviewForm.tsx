@@ -61,13 +61,13 @@ export default function ReviewForm() {
       </div>
 
       <div>
-        <label htmlFor="rv-location" className="block text-sm font-semibold text-gray-900 mb-2">الحي / المدينة</label>
+        <label htmlFor="rv-location" className="block text-sm font-semibold text-gray-900 mb-2">حيّك في الرياض</label>
         <input id="rv-location" className={field} value={location} onChange={(e) => setLocation(e.target.value)} maxLength={60} placeholder="مثال: حي النرجس" required />
       </div>
 
       <div className="sm:col-span-2">
         <label htmlFor="rv-email" className="block text-sm font-semibold text-gray-900 mb-2">
-          البريد الإلكتروني <span className="font-normal text-gray-500">(اختياري — لا يُنشر)</span>
+          بريدك <span className="font-normal text-gray-500">(إن أردت، ولا يظهر للزوار)</span>
         </label>
         <input
           id="rv-email"
@@ -80,12 +80,12 @@ export default function ReviewForm() {
           maxLength={120}
         />
         <p className="text-xs text-gray-500 mt-1.5">
-          نتحقق به من أنك اشتريت من المحل، ثم تظهر على تقييمك علامة «عميل موثّق». لا يراه الزوار.
+          نتأكد به أنك اشتريت من المحل، ثم نضع بجانب اسمك «عميل موثّق».
         </p>
       </div>
 
       <div>
-        <label htmlFor="rv-service" className="block text-sm font-semibold text-gray-900 mb-2">الخدمة</label>
+        <label htmlFor="rv-service" className="block text-sm font-semibold text-gray-900 mb-2">ماذا اشتريت؟</label>
         <select id="rv-service" className={field} value={service} onChange={(e) => setService(e.target.value)}>
           {REVIEW_SERVICES.map((s) => (
             <option key={s} value={s}>{s}</option>
@@ -94,7 +94,7 @@ export default function ReviewForm() {
       </div>
 
       <div>
-        <span className="block text-sm font-semibold text-gray-900 mb-2">التقييم</span>
+        <span className="block text-sm font-semibold text-gray-900 mb-2">عدد النجوم</span>
         <div className="flex items-center gap-1.5" role="radiogroup" aria-label="التقييم">
           {[1, 2, 3, 4, 5].map((n) => (
             <button
@@ -113,7 +113,7 @@ export default function ReviewForm() {
       </div>
 
       <div className="sm:col-span-2">
-        <label htmlFor="rv-body" className="block text-sm font-semibold text-gray-900 mb-2">تجربتك</label>
+        <label htmlFor="rv-body" className="block text-sm font-semibold text-gray-900 mb-2">اكتب تجربتك معنا</label>
         <textarea
           id="rv-body"
           className={`${field} resize-y min-h-[120px]`}
@@ -123,12 +123,12 @@ export default function ReviewForm() {
           placeholder="ما الذي طلبته؟ كيف كان التنفيذ والالتزام بالموعد؟"
           required
         />
-        <p className="text-xs text-gray-500 mt-1.5">{body.length} / 900</p>
+        <p className="text-xs text-gray-500 mt-1.5">{body.length} حرف من 900</p>
       </div>
 
       {/* Honeypot — hidden from people, tempting to bots */}
       <div aria-hidden="true" className="hidden">
-        <label htmlFor="rv-website">لا تملأ هذا الحقل</label>
+        <label htmlFor="rv-website">اترك هذا فارغًا</label>
         <input id="rv-website" tabIndex={-1} autoComplete="off" value={website} onChange={(e) => setWebsite(e.target.value)} />
       </div>
 
@@ -142,10 +142,10 @@ export default function ReviewForm() {
           disabled={status === 'sending'}
           className="w-full bg-primary hover:opacity-90 disabled:opacity-60 text-white font-bold rounded-lg px-8 py-4 transition-colors"
         >
-          {status === 'sending' ? 'جارٍ الإرسال…' : 'أضف تقييمك'}
+          {status === 'sending' ? 'جارٍ الإرسال…' : 'أرسل التقييم'}
         </button>
         <p className="text-center text-sm text-gray-500 mt-3">
-          يُنشر تقييمك على الموقع مباشرة. لا تكتب أرقام تواصل أو روابط.
+          يظهر تقييمك هنا فور إرساله، فلا تضع فيه رقم هاتف أو رابطًا.
         </p>
       </div>
     </form>
