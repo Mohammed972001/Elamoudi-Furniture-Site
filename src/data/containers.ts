@@ -37,7 +37,7 @@ export const containerSections: ContainerSection[] = [
       },
       {
         id: "parket",
-        name: "ارضيات  باركيه",
+        name: "ارضيات باركيه",
         image: "/images/catg/barqya.webp",
         href: "/products/parket",
       },
@@ -55,7 +55,7 @@ export const containerSections: ContainerSection[] = [
       },
       {
         id: "hospital-flooring",
-        name: "ارضيات مستيشفيات",
+        name: "ارضيات مستشفيات",
         image: "/images/catg/hospital.jpg",
         href: "/products/hospital-flooring",
       },
