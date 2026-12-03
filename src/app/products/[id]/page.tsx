@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
+import { getArticle } from "@/data/articles";
 import { getProductById, productsDetails } from "@/data/products";
 import { getContainerById } from "@/data/containers";
 import { Metadata } from "next";
@@ -83,6 +85,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   ];
 
   const categorysMain = getContainerById(product.related ?? "categorys-main");
+  const productArticles = (product.articles ?? []).flatMap((slug) => getArticle(slug) ?? []);
 
   return (
     <>
@@ -104,6 +107,27 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
       {/* Product View Component */}
       <ProductView product={product} />
+
+      {productArticles.length > 0 && (
+        <section className="bg-gray-50 px-4 pb-10">
+          <div className="max-w-7xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">مقالات تفيدك في الاختيار</h2>
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+              {productArticles.map((article) => (
+                <Link
+                  key={article.slug}
+                  href={`/articles/${article.slug}`}
+                  className="group flex flex-col rounded-xl bg-white p-5 shadow-sm transition-shadow hover:shadow-md"
+                >
+                  <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-blue-700">{article.title}</h3>
+                  <p className="flex-1 text-gray-700 leading-relaxed">{article.description}</p>
+                  <span className="mt-3 font-semibold text-blue-700">اقرأ المقال</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Categories Section */}
       {categorysMain && (

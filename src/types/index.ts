@@ -90,6 +90,11 @@ export interface ProductDetails {
   videos?: ProductVideo[];
   /** Container id of the card row under the page. Defaults to the flooring categories. */
   related?: string;
+  /**
+   * Slugs of articles shown in the «مقالات عن المنتج» block under the FAQ. Listed per product, not derived
+   * from the articles, so a page under a ranking test is only touched once its reading is done.
+   */
+  articles?: string[];
 }
 
 export interface ProductVideo {

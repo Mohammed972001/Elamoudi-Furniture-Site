@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/carpets`,
-      lastModified: '2026-11-09',
+      lastModified: '2026-11-28',
       changeFrequency: 'weekly',
       priority: 0.9,
     },
@@ -67,7 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/reviews`,
-      lastModified: '2026-09-29',
+      lastModified: '2026-12-01',
       changeFrequency: 'weekly',
       priority: 0.6,
     },
