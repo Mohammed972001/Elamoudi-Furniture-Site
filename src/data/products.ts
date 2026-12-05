@@ -3,7 +3,8 @@ import { ProductDetails } from "@/types";
 export const productsDetails: ProductDetails[] = [
   {
     id: "mosque-carpets",
-    updated: "2026-11-11",
+    updated: "2026-12-05",
+    articles: ["تركيب-الموكيت-في-الرياض"],
     answer: "نورّد موكيت المساجد ونركّبه في الرياض للمساجد والجوامع والمصليات، ونبيع بالجملة للمساجد. المعاينة والقياس مجانًا داخل الرياض، والتركيب يُحسب بالمتر. أرسل مساحة المسجد وصوره على الواتساب ليصلك عرض السعر.",
     rooms: [
       {
