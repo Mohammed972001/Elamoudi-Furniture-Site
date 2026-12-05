@@ -10,6 +10,7 @@ const CAMPAIGN_LABEL: Record<string, string> = {
   parquet: 'الباركيه',
   vinyl: 'الفينيل',
   medical_vinyl: 'الفينيل الطبي',
+  home_carpet: 'موكيت المنازل',
   office_carpet: 'موكيت المكاتب',
   rubber: 'الربل',
   foam: 'الفوم',
