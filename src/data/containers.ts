@@ -64,7 +64,7 @@ export const containerSections: ContainerSection[] = [
   },
   {
     id: "garden-services",
-    title: "حول حديقتك الي واحة جميلة",
+    title: "حوّل حديقتك إلى واحة جميلة",
     items: [
       {
         id: "shlal",

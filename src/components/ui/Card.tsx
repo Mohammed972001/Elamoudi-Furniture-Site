@@ -105,7 +105,7 @@ const Card: React.FC<CardProps> = ({ item, className = "" }) => {
                 ? 'scale-110'
                 : 'group-hover:scale-105'
             } ${imageLoaded ? 'opacity-100' : 'opacity-0'}`}
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+            sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 25vw"
             onLoad={handleImageLoad}
             priority={false}
           />
@@ -114,11 +114,11 @@ const Card: React.FC<CardProps> = ({ item, className = "" }) => {
         )}
 
         {/* Title Overlay */}
-        <div className={`absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-center justify-center text-center pointer-events-none transition-opacity duration-300 ${
+        <div className={`absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end justify-center text-center pointer-events-none transition-opacity duration-300 ${
           imageLoaded ? 'opacity-100' : 'opacity-0'
         }`}>
-          <div className="p-4 w-full">
-            <h3 className={`font-bold text-white text-2xl transition-colors duration-200 text-center ${
+          <div className="p-3 md:p-4 w-full">
+            <h3 className={`font-bold text-white text-lg md:text-2xl leading-snug drop-shadow-md transition-colors duration-200 text-center ${
               isActive 
                 ? 'text-blue-200' 
                 : 'group-hover:text-blue-200'

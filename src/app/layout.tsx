@@ -140,7 +140,7 @@ export default function RootLayout({ children }: Readonly<RootLayoutProps>) {
           `}
         </Script>
       </head>
-      <body className="antialiased">
+      <body className="antialiased pb-16 md:pb-0">
         <WebSiteSchema />
         <LocalBusinessSchema />
         <div className="min-h-screen bg-custom-background">
