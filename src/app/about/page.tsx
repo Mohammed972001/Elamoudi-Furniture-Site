@@ -32,7 +32,6 @@ const PRODUCT_GROUPS = [
     label: 'للمساجد والمكاتب',
     items: [
       { name: 'موكيت مساجد', href: '/products/mosque-carpets' },
-      { name: 'فينيل مساجد', href: '/products/vinyl-mosque' },
       { name: 'موكيت وأرضيات مكاتب', href: '/products/office-flooring' },
     ],
   },

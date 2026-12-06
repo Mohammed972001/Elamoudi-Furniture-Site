@@ -57,6 +57,13 @@ const nextConfig: NextConfig = {
         destination: '/products/mokite',
         permanent: true,
       },
+      // Mosque vinyl came with the original template; the shop does not sell it
+      // (the user, 2026-12-06). Its visitors wanted mosque flooring.
+      {
+        source: '/products/vinyl-mosque',
+        destination: '/products/mosque-carpets',
+        permanent: true,
+      },
     ];
   },
 

@@ -59,12 +59,6 @@ export const containerSections: ContainerSection[] = [
         image: "/images/catg/hospital.jpg",
         href: "/products/hospital-flooring",
       },
-      {
-        id: "vinyl-mosque",
-        name: "فينيل مساجد",
-        image: "/images/catg/vinylmsagd.webp",
-        href: "/products/vinyl-mosque",
-      },
     ]
     
   },

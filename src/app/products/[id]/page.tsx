@@ -16,7 +16,7 @@ interface ProductPageProps {
   }>;
 }
 
-const CARPET_IDS = new Set(["mokite", "turky-mshager", "mosque-carpets", "office-flooring", "vinyl-mosque"]);
+const CARPET_IDS = new Set(["mokite", "turky-mshager", "mosque-carpets", "office-flooring"]);
 const FURNITURE_IDS = new Set(["modern-sofas", "classic-majlis", "curtains"]);
 
 // Generate static params for all products (for SSG optimization)

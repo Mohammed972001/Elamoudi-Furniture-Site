@@ -68,12 +68,6 @@ const TYPES = [
     image: "/images/catg/mactbia.webp",
     text: "مربعات موكيت للمكاتب والشركات، مع عروض جملة للشركات.",
   },
-  {
-    id: "vinyl-mosque",
-    name: "فينيل مساجد",
-    image: "/images/catg/vinylmsagd.webp",
-    text: "أرضية فينيل للمساجد والمصليات لمن يفضّلها على الموكيت.",
-  },
 ];
 
 const PLACES = [
