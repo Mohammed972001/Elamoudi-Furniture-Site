@@ -57,7 +57,7 @@ const FloatingButtons = () => {
 
       {/* Chat assistant - above WhatsApp */}
 
-      <div className="fixed left-3 bottom-20 md:left-4 md:bottom-40 z-50">
+      <div className="hidden md:block fixed left-4 bottom-40 z-50">
 
         <ChatWidget panelPosition="bottom-56 left-4" />
 
@@ -92,8 +92,8 @@ const FloatingButtons = () => {
         </div>
       </div>
 
-      {/* Phones: one bar at the bottom with both ways to reach the shop, so no button covers the text */}
-      <div className="md:hidden fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-2 border-t border-gray-200 bg-white/95 px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] shadow-[0_-4px_12px_rgba(0,0,0,0.08)] backdrop-blur">
+      {/* Phones: one bar at the bottom with both ways to reach the shop and the assistant, so no button floats over the text */}
+      <div className="md:hidden fixed inset-x-0 bottom-0 z-40 grid grid-cols-[1fr_1fr_auto] gap-2 border-t border-gray-200 bg-white/95 px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] shadow-[0_-4px_12px_rgba(0,0,0,0.08)] backdrop-blur">
         <button
           onClick={handleCall}
           className="flex items-center justify-center gap-2 rounded-xl bg-blue-600 py-3 text-base font-bold text-white active:bg-blue-700"
@@ -114,6 +114,7 @@ const FloatingButtons = () => {
           </svg>
           واتساب
         </button>
+        <ChatWidget panelPosition="bottom-20 left-3" launcherSize="h-12 w-12 rounded-xl" />
       </div>
     </>
   );

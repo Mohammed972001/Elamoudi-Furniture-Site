@@ -9,7 +9,7 @@ const SearchBar = () => (
       <input
         type="search"
         id="search"
-        placeholder="عن ماذا تبحث؟"
+        placeholder="ابحث عن منتج"
         className="w-full px-4 py-2 pr-10 text-sm text-black border border-gray-200 rounded-full focus:ring-2 focus:ring-amber-500 focus:border-transparent outline-none bg-white"
         aria-label="البحث عن المنتجات في الموقع"
      

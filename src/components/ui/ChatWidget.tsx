@@ -56,7 +56,7 @@ function ChatIcon() {
   );
 }
 
-export default function ChatWidget({ panelPosition = "bottom-24 end-5" }: { panelPosition?: string }) {
+export default function ChatWidget({ panelPosition = "bottom-24 end-5", launcherSize = "h-14 w-14 rounded-full shadow-2xl" }: { panelPosition?: string; launcherSize?: string }) {
   const [open, setOpen] = useState(false);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [input, setInput] = useState("");
@@ -105,7 +105,7 @@ export default function ChatWidget({ panelPosition = "bottom-24 end-5" }: { pane
         aria-label={open ? "إغلاق المساعد" : "اسأل المساعد"}
         aria-expanded={open}
         aria-controls="site-chat"
-        className={`flex h-14 w-14 items-center justify-center rounded-full shadow-2xl transition-colors ${THEME.launcher}`}
+        className={`flex ${launcherSize} items-center justify-center transition-colors ${THEME.launcher}`}
       >
         <ChatIcon />
       </button>
