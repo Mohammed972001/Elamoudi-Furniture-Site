@@ -64,6 +64,8 @@ export interface ProductDetails {
   title: string;
   description: string;
   detailedDescription?: string;
+  /** The <title> for search results, when it should differ from the page heading (`title`). */
+  metaTitle?: string;
   metaDescription: string;
   keywords: string[];
   images: string[];

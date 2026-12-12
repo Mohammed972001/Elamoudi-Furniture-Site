@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   }
 
   return {
-    title: product.title,
+    title: product.metaTitle ?? product.title,
     description: product.metaDescription,
     alternates: {
       canonical: `/products/${id}`,
@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
     // A product without photos keeps the site-wide share image.
     openGraph: pageOpenGraph(
       `/products/${id}`,
-      product.title,
+      product.metaTitle ?? product.title,
       product.metaDescription,
       product.images.length > 0
         ? product.images.slice(0, 4).map((img, index) => ({

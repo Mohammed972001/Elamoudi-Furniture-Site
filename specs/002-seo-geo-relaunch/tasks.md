@@ -79,7 +79,7 @@ Nothing ships outside its release. Titles stay locked for 21 days.
   - a nav link «مقالات» in `src/constants/navigation.ts`.
 - [x] T021 [US1] *Shipped 29 Nov (3f7e69b) as /articles/باركيه-للحمامات-والمطابخ; dupcheck under 30%.* Write article 1, «باركيه للحمامات والمطابخ: ينفع ولا لأ؟», in `src/data/articles/parquet-bathrooms-kitchens.ts`, following `contracts/content-contract.md`. Use the plan's content map row 1 for its queries and links. Run dupcheck (under 30%) before release. Ships in R3.
 - [x] T022 [US1] *Live 6 Dec (9b6d51a), slug أنواع-الفينيل-للبيت, 0% overlap with alsurye.* Write article 4, «أنواع الفينيل للبيت…», in `src/data/articles/vinyl-types-home.ts`. Because it has the highest overlap risk, compare section by section with alsurye's «دليل-ارضيات-الفينيل-رول» before release. Ships in R6.
-- [ ] T023 [US1] Write article 5, «تركيب الباركيه والفينيل فوق السيراميك…», in `src/data/articles/over-tiles.ts`. Ships in R7.
+- [ ] T023 [US1] *Postponed 13 Dec: no impressions for «over tiles» in 90 days. «فينيل للمطبخ» (`vinyl-kitchen.ts`) took the slot.* Write article 5, «تركيب الباركيه والفينيل فوق السيراميك…», in `src/data/articles/over-tiles.ts`. Ships in R7.
 - [ ] T024 [US1] *Started 3 Dec (a5ee49d): products list their articles in an `articles` field, shown as cards under the FAQ. Parket and water-resistant-carpet link article 1. Give vinyl-roll, mokite, turky-mshager and office-flooring the block only after their ledger readings (37–40, 44). vinyl-roll and mokite done 12 Dec (d05c579, 58efdea); turky-mshager (reading 56) and office-flooring (reading 44) still wait.* Add in-text links from parket, vinyl-roll and hospital-flooring to articles 1, 4 and 5 in `src/data/products.ts` once each is live.
 
 **Checkpoint**: US1 works on its own: 3 deep product pages and 3 room-angle articles, all linked both ways.
@@ -157,7 +157,7 @@ Nothing ships outside its release. Titles stay locked for 21 days.
 
 - [x] T039 [US5] Extend T001's script to print the SC table (SC-001…SC-008) with baseline, current and target. SC-005 comes from the AI-check rows. *Done 5 Nov: the script prints the table first. SC-005 counts a question when any assistant's latest answer cites the shop; accuracy stays a manual call in the log.*
 - [ ] T040 [US5] Produce the 2-weekly reports in W3, W5, W7, W9 and W11, and summarise each to the user in Egyptian Arabic.
-- [ ] T041 [US5] Run the W8 checkpoint: re-plan W9–W12 in plan.md from the data, for example dropping or adding an article or merging a page. Get the user's go before shipping any change.
+- [x] T041 [US5] *Done 13 Dec at the user's request: plan.md, «Clicks plan».* Run the W8 checkpoint: re-plan W9–W12 in plan.md from the data, for example dropping or adding an article or merging a page. Get the user's go before shipping any change.
 
 ---
 

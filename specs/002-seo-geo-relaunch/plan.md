@@ -114,6 +114,42 @@ public/<indexnow-key>.txt         # NEW: IndexNow key file
 There is a report every 2 weeks (FR-002, SC tracking). The ads review of 3 Nov falls in W1, before
 any landing page changes, so the ads results stay readable.
 
+## Clicks plan, 13 Dec 2026 to 7 Feb 2027 (W8 checkpoint)
+
+**Where the site stands** (Search Console, 28 days to 10 Dec against the 28 days before): 184 clicks
+(was 123), 9,374 impressions (was 6,965), position 15.3 (was 16.7). The home page brings 69 of the
+clicks, and 158 of the 184 come from phones.
+
+**Where clicks are lost:**
+
+| Query group | Page | 28 days | Cause |
+|---|---|---|---|
+| عشب صناعي / العشب الصناعي | artificial-grass | 0 clicks of 355, page fell from ~60 impressions a day to ~7 | The 12 Nov answer, rooms and FAQ (ledger -24): harmful in 9 readings in a row |
+| موكيت مساجد / موكيت مسجد | mosque-carpets | 3 of 154 at 4.6–5.5 | The result says «جودة عالية» and no price |
+| فينيل للمطبخ / مطابخ | vinyl-roll | 0 of 80 (157 in 90 days) at 1–4 | No page or title about kitchens |
+| صور موكيت | turky-mshager | 0 of 42 (231 in 90 days with «ارضيات») at 1.2 | People want photos; no page is built around them |
+| محلات موكيت في الرياض, موكيت الرياض | / | 0 of 45 at 8–15 | The home page is about furniture first |
+| carpet hub terms | /carpets | 5 of 733 | Position 30, title locked to 19 Dec |
+
+**Schedule** (3 pages a run, one new page a week, guard before each change):
+
+| Date | Change | Expected effect |
+|---|---|---|
+| 13 Dec | Revert the 12 Nov grass additions. Price in the mosque result title. New article «فينيل للمطبخ» (takes T023's slot: «over tiles» had no impressions in 90 days) | Grass back towards 60 impressions a day; mosque clicks 3 → 6–10 a month |
+| 16–18 Dec | Read ledger -56, -59 (the turky and water-resistant reverts) and -62 (answers on 3 rubber and foam pages). **No page gets a new answer block before this reading** | Tells whether the answer block itself hurts |
+| 19 Dec | /carpets title with a price, if the guard allows. Link the kitchen article from vinyl-roll. Vinyl-roll's title only if the guard allows it, because it brings contacts | /carpets 5 → 10+ |
+| 20 Dec | New page: carpet photos by room and colour, from photos already on the site (no women, no new claims) | «صور موكيت» group |
+| 27 Dec | Home page: a short carpet block near the top (addition only) for «محلات موكيت في الرياض». Second AI check (T030) | 2–5 more clicks a week |
+| 3 Jan | T031, floors room by room | New long queries |
+| 10 Jan | Report. Expand the two best pages, drop or merge the weakest | |
+| 7 Feb | Final reading against the targets | |
+
+**Targets** (estimates, not promises): 220–260 clicks in the 28 days to 10 Jan, 280–330 in the 28 days
+to 7 Feb.
+
+**Stop rule**: the third harmful reading in a row on 14 days or more gets reverted at the next run. The
+grass page stayed harmed for nearly four weeks because that rule was not applied.
+
 ## Content map (first wave, 6 articles; lane option A of Q2)
 
 | # | Article (working title) | Real queries behind it (GSC, 28 days) | Links to | Sister-site overlap check |
