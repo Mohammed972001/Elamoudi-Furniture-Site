@@ -3,14 +3,17 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { FaWhatsapp, FaPhone, FaChevronLeft, FaChevronRight, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaWhatsapp, FaPhone, FaChevronLeft, FaChevronRight, FaMapMarkerAlt, FaPlay } from 'react-icons/fa';
 import { ProductDetails } from "@/types";
 import SEOContent from "@/components/seo/SEOContent";
 import FAQ from "@/components/seo/FAQ";
 import VideoCard from "@/components/ui/VideoCard";
+import GalleryVideo from "@/components/ui/GalleryVideo";
 import { BUSINESS } from "@/constants/business";
 import { reportContact } from "@/constants/conversions";
 import { withAdSource } from "@/constants/adSource";
+
+type Slide = { kind: 'image'; src: string } | { kind: 'video'; file: string; title: string };
 
 interface ProductViewProps {
   product: ProductDetails;
@@ -21,6 +24,12 @@ export default function ProductView({ product }: ProductViewProps) {
   const [isZoomed, setIsZoomed] = useState(false);
   const [zoomPosition, setZoomPosition] = useState({ x: 0, y: 0 });
   const hasImages = product.images.length > 0;
+  const galleryVideos = product.videos?.filter((v) => v.gallery) ?? [];
+  const sectionVideos = product.videos?.filter((v) => !v.gallery) ?? [];
+  // Gallery videos go right after the main photo, so the page still opens on a photo.
+  const slides: Slide[] = product.images.map((src) => ({ kind: 'image', src }));
+  slides.splice(Math.min(1, slides.length), 0, ...galleryVideos.map((v): Slide => ({ kind: 'video', file: v.file, title: v.title })));
+  const current = slides[selectedImageIndex] ?? slides[0];
 
   const handleImageHover = (e: React.MouseEvent<HTMLDivElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
@@ -31,13 +40,13 @@ export default function ProductView({ product }: ProductViewProps) {
 
   const nextImage = () => {
     setSelectedImageIndex((prev) => 
-      prev === product.images.length - 1 ? 0 : prev + 1
+      prev === slides.length - 1 ? 0 : prev + 1
     );
   };
 
   const prevImage = () => {
     setSelectedImageIndex((prev) => 
-      prev === 0 ? product.images.length - 1 : prev - 1
+      prev === 0 ? slides.length - 1 : prev - 1
     );
   };
 
@@ -143,75 +152,88 @@ export default function ProductView({ product }: ProductViewProps) {
               their own yet (the rubber pages). */}
           {hasImages && (
           <div className="space-y-3 lg:col-start-1 lg:row-start-1 lg:row-span-2">
-            {/* Main Image with Zoom */}
+            {/* Main slide: a photo with zoom, or a video */}
             <div className="relative aspect-square bg-white rounded-lg overflow-hidden shadow-md group">
-              <div 
-                className="relative w-full h-full cursor-zoom-in"
-                onMouseEnter={() => setIsZoomed(true)}
-                onMouseLeave={() => setIsZoomed(false)}
-                onMouseMove={handleImageHover}
-              >
-                <Image
-                  src={product.images[selectedImageIndex]}
-                  alt={product.title}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className={`object-cover transition-transform duration-300 ${
-                    isZoomed ? 'scale-150' : 'scale-100'
-                  }`}
-                  style={{
-                    transformOrigin: isZoomed ? `${zoomPosition.x}% ${zoomPosition.y}%` : 'center'
-                  }}
-                  priority
-                />
-                
-                {/* Navigation Arrows */}
-                {product.images.length > 1 && (
-                  <>
-                    <button
-                      onClick={prevImage}
-                      className="absolute left-2 top-1/2 transform -translate-y-1/2 bg-black/50 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-black/70"
-                    >
-                      <FaChevronRight className="w-4 h-4" />
-                    </button>
-                    <button
-                      onClick={nextImage}
-                      className="absolute right-2 top-1/2 transform -translate-y-1/2 bg-black/50 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-black/70"
-                    >
-                      <FaChevronLeft className="w-4 h-4" />
-                    </button>
-                  </>
-                )}
-                
-                {/* Image Counter */}
-                <div className="absolute bottom-2 right-2 bg-black/70 text-white px-2 py-1 rounded text-sm">
-                  {selectedImageIndex + 1} / {product.images.length}
+              {current.kind === 'video' ? (
+                <GalleryVideo key={current.file} file={current.file} title={current.title} />
+              ) : (
+                <div
+                  className="relative w-full h-full cursor-zoom-in"
+                  onMouseEnter={() => setIsZoomed(true)}
+                  onMouseLeave={() => setIsZoomed(false)}
+                  onMouseMove={handleImageHover}
+                >
+                  <Image
+                    src={current.src}
+                    alt={product.title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className={`object-cover transition-transform duration-300 ${
+                      isZoomed ? 'scale-150' : 'scale-100'
+                    }`}
+                    style={{
+                      transformOrigin: isZoomed ? `${zoomPosition.x}% ${zoomPosition.y}%` : 'center'
+                    }}
+                    priority
+                  />
                 </div>
+              )}
+
+              {/* Navigation Arrows */}
+              {slides.length > 1 && (
+                <>
+                  <button
+                    onClick={prevImage}
+                    aria-label="السابق"
+                    className="absolute left-2 top-1/2 transform -translate-y-1/2 bg-black/50 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-black/70"
+                  >
+                    <FaChevronRight className="w-4 h-4" />
+                  </button>
+                  <button
+                    onClick={nextImage}
+                    aria-label="التالي"
+                    className="absolute right-2 top-1/2 transform -translate-y-1/2 bg-black/50 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-black/70"
+                  >
+                    <FaChevronLeft className="w-4 h-4" />
+                  </button>
+                </>
+              )}
+
+              {/* Counter: at the top on a video, clear of its controls */}
+              <div className={`absolute right-2 bg-black/70 text-white px-2 py-1 rounded text-sm ${current.kind === 'video' ? 'top-2' : 'bottom-2'}`}>
+                {selectedImageIndex + 1} / {slides.length}
               </div>
             </div>
-            
+
             {/* Thumbnails: one horizontal strip. The old 4-per-row grid
                 stacked up to four rows (13 photos on the carpet page) above
                 everything else on a phone. */}
-            {product.images.length > 1 && (
+            {slides.length > 1 && (
               <div className="flex gap-2 overflow-x-auto pb-1">
-                {product.images.map((image, index) => (
+                {slides.map((slide, index) => (
                   <button
                     type="button"
                     key={index}
-                    aria-label={`عرض الصورة ${index + 1}`}
+                    aria-label={slide.kind === 'video' ? `عرض الفيديو: ${slide.title}` : `عرض الصورة ${index + 1}`}
                     className={`relative w-16 h-16 lg:w-20 lg:h-20 shrink-0 bg-white rounded-lg overflow-hidden shadow-sm ${
                       selectedImageIndex === index ? 'ring-2 ring-blue-500' : ''
                     }`}
                     onClick={() => setSelectedImageIndex(index)}
                   >
                     <Image
-                      src={image}
-                      alt={`${product.title} - صورة ${index + 1}`}
+                      src={slide.kind === 'video' ? `/furniture/${slide.file}.jpg` : slide.src}
+                      alt={slide.kind === 'video' ? slide.title : `${product.title} - صورة ${index + 1}`}
                       fill
                       sizes="80px"
                       className="object-cover"
                     />
+                    {slide.kind === 'video' && (
+                      <span className="absolute inset-0 flex items-center justify-center bg-black/25">
+                        <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white/90 text-gray-900">
+                          <FaPlay className="h-3 w-3 translate-x-px" />
+                        </span>
+                      </span>
+                    )}
                   </button>
                 ))}
               </div>
@@ -244,28 +266,31 @@ export default function ProductView({ product }: ProductViewProps) {
         </div>
 
         {product.videos && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                '@context': 'https://schema.org',
+                '@graph': product.videos.map((v) => ({
+                  '@type': 'VideoObject',
+                  name: v.title,
+                  description: `${v.title} من العمودي للمفروشات بالرياض.`,
+                  thumbnailUrl: `${BUSINESS.url}/furniture/${v.file}.jpg`,
+                  contentUrl: `${BUSINESS.url}/furniture/${v.file}.mp4`,
+                  uploadDate: '2026-11-09T12:00:00+03:00',
+                  duration: `PT${v.seconds}S`,
+                  publisher: { '@id': BUSINESS.id },
+                })),
+              }),
+            }}
+          />
+        )}
+
+        {sectionVideos.length > 0 && (
           <section className="mt-10">
-            <script
-              type="application/ld+json"
-              dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                  '@context': 'https://schema.org',
-                  '@graph': product.videos.map((v) => ({
-                    '@type': 'VideoObject',
-                    name: v.title,
-                    description: `${v.title} من العمودي للمفروشات بالرياض.`,
-                    thumbnailUrl: `${BUSINESS.url}/furniture/${v.file}.jpg`,
-                    contentUrl: `${BUSINESS.url}/furniture/${v.file}.mp4`,
-                    uploadDate: '2026-11-09T12:00:00+03:00',
-                    duration: `PT${v.seconds}S`,
-                    publisher: { '@id': BUSINESS.id },
-                  })),
-                }),
-              }}
-            />
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">شاهد الموديلات بالفيديو</h2>
             <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-              {product.videos.map((v) => (
+              {sectionVideos.map((v) => (
                 <VideoCard key={v.file} file={v.file} title={v.title} />
               ))}
             </div>

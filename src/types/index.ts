@@ -103,6 +103,8 @@ export interface ProductVideo {
   file: string;
   title: string;
   seconds: number;
+  /** Shown with sound as the second slide of the photo gallery, instead of in the video section. */
+  gallery?: boolean;
 }
 
 export interface ProductRoom {

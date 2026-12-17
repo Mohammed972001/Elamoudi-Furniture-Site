@@ -199,12 +199,13 @@ export const productsDetails: ProductDetails[] = [
       "/makteb/office-tiles-8.jpg",
       "/makteb/office-tiles-9.jpg"
     ],
-    // Stills and the 9s-59s cut of the owner's carpet-tile video, sent 2026-12-17.
+    // Stills and the 9s-59s cut of the owner's carpet-tile video (sent 2026-12-17), shown with sound in the gallery.
     videos: [
       {
-        "file": "office-carpet-tiles",
+        "file": "office-tiles-video",
         "title": "بلاط موكيت 50×50 سم: تركيب بدون غراء وتغيير القطعة لوحدها",
-        "seconds": 50
+        "seconds": 50,
+        "gallery": true
       }
     ],
     availableColors: [
