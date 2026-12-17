@@ -182,12 +182,14 @@ export const productsDetails: ProductDetails[] = [
 إذا كنتم تبحثون عن أرضيات تجمع بين الأناقة المهنية والجودة والمتانة، فإن أرضيات مكتبية هي الخيار الأمثل لمكاتبكم. تواصلوا معنا الآن للحصول على استشارة وعرض سعر.`,
     metaDescription: "موكيت مكاتب وبلاط موكيت وأرضيات مكتبية عصرية ومتينة للشركات بالرياض. عازلة للصوت ومقاومة للبقع وسهلة التنظيف.",
     keywords: ["موكيت مكاتب", "بلاط موكيت", "أرضيات مكتبية", "فينيل مكاتب", "أرضيات شركات", "فلورنج مكاتب", "أرضيات تجارية"],
+    // The owner's photos and catalogue colours sent 2026-12-17.
     images: [
       "/images/catg/mactbia.webp",
       "/makteb/WhatsApp Image 2025-08-02 at 6.41.44 PM.jpeg",
       "/makteb/WhatsApp Image 2025-08-02 at 6.41.45 PM (1).jpeg",
       "/makteb/WhatsApp Image 2025-08-02 at 6.41.45 PM.jpeg",
-      "/makteb/WhatsApp Image 2025-08-02 at 6.41.46 PM.jpeg"
+      "/makteb/WhatsApp Image 2025-08-02 at 6.41.46 PM.jpeg",
+      "/makteb/office-tiles-1.jpg"
     ],
     availableColors: [
       { name: "رمادي مكتبي", value: "#757575" },
@@ -285,6 +287,7 @@ export const productsDetails: ProductDetails[] = [
 إذا كنتم تريدون حديقة خضراء جميلة بأقل جهد وتكلفة، فإن العشب الصناعي هو الخيار الأمثل. تواصلوا معنا الآن لتحديد موعد المعاينة والحصول على عرض سعر شامل التركيب.`,
     metaDescription: "عشب صناعي طبيعي المظهر للحدائق والملاعب. جودة عالية، مقاوم للطقس، بدون صيانة. اجعل حديقتك خضراء طوال العام.",
     keywords: ["عشب صناعي", "نجيل صناعي", "عشب حدائق", "عشب ملاعب", "نجيلة صناعية"],
+    // The owner's photos and catalogue colours sent 2026-12-17.
     images: [
       "/images/catg/grass.webp",
       "/3shb/WhatsApp Image 2025-08-02 at 6.40.17 PM (1).jpeg",
@@ -293,7 +296,15 @@ export const productsDetails: ProductDetails[] = [
       "/3shb/WhatsApp Image 2025-08-02 at 6.40.18 PM (1).jpeg",
       "/3shb/WhatsApp Image 2025-08-02 at 6.40.18 PM.jpeg",
       "/3shb/WhatsApp Image 2025-08-02 at 6.40.19 PM (1).jpeg",
-      "/3shb/WhatsApp Image 2025-08-02 at 6.40.19 PM.jpeg"
+      "/3shb/WhatsApp Image 2025-08-02 at 6.40.19 PM.jpeg",
+      "/grass/grass-01.jpg",
+      "/grass/grass-02.jpg",
+      "/grass/grass-03.jpg",
+      "/grass/grass-04.jpg",
+      "/grass/grass-06.jpg",
+      "/grass/grass-07.jpg",
+      "/grass/grass-08.jpg",
+      "/grass/grass-09.jpg"
     ],
     availableColors: [
       { name: "أخضر طبيعي", value: "#4CAF50" },
@@ -516,10 +527,31 @@ export const productsDetails: ProductDetails[] = [
 إذا كنتم تريدون إضافة لمسة من الفخامة والجمال الطبيعي لمنزلكم، فإن أرضيات باركيه هي الخيار الأمثل. تواصلوا معنا الآن لمعاينة العينات والحصول على استشارة من خبرائنا.`,
     metaDescription: "أرضيات باركيه بالرياض من العمودي للمفروشات ✓ توريد وتركيب أو تركيب فقط ✓ معاينة وقياس مجاناً ✓ عرض سعر على الواتساب",
     keywords: ["باركيه", "أرضيات خشبية", "باركيه طبيعي", "خشب طبيعي", "أرضيات فاخرة"],
+    // The owner's photos and catalogue colours sent 2026-12-17.
     images: [
       "/images/catg/barqya.webp",
       "/braqiee/WhatsApp Image 2025-08-02 at 6.34.33 PM (1).jpeg",
-      "/braqiee/WhatsApp Image 2025-08-02 at 6.34.33 PM.jpeg"
+      "/braqiee/WhatsApp Image 2025-08-02 at 6.34.33 PM.jpeg",
+      "/parket/install-01.jpg",
+      "/parket/install-02.jpg",
+      "/parket/install-03.jpg",
+      "/parket/install-04.jpg",
+      "/parket/install-05.jpg",
+      "/parket/install-06.jpg",
+      "/parket/install-07.jpg",
+      "/parket/install-08.jpg",
+      "/parket/install-09.jpg",
+      "/parket/install-10.jpg",
+      "/parket/install-11.jpg",
+      "/parket/herringbone-01.jpg",
+      "/parket/herringbone-02.jpg",
+      "/parket/herringbone-03.jpg",
+      "/parket/herringbone-04.jpg",
+      "/parket/herringbone-05.jpg",
+      "/parket/herringbone-06.jpg",
+      "/parket/herringbone-07.jpg",
+      "/parket/herringbone-08.jpg",
+      "/parket/herringbone-09.jpg"
     ],
     availableColors: [
       { name: "بلوط ذهبي", value: "#D4A574" },
@@ -627,6 +659,7 @@ export const productsDetails: ProductDetails[] = [
 أرسل مقاس الغرفة وصورتها على الواتساب، أو زر معرضنا في حراج بن قاسم، لتصلك الألوان المتوفرة وعرض السعر.`,
     metaDescription: "موكيت فاخر بالرياض ✓ تشكيلة واسعة للمنازل والمكاتب ✓ توصيل وتركيب ✓  جودة عالية تدوم سنوات!",
     keywords: ["موكيت", "سجاد", "موكيت منازل", "فرش أرضي", "موكيت ناعم"],
+    // The owner's photos and catalogue colours sent 2026-12-17.
     images: [
       "/images/catg/mokite.jpg",
       "/turky mshager/WhatsApp Image 2025-08-02 at 6.36.14 PM (1).jpeg",
@@ -640,7 +673,17 @@ export const productsDetails: ProductDetails[] = [
       "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM (1).jpeg",
       "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM (2).jpeg",
       "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM (3).jpeg",
-      "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM.jpeg"
+      "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM.jpeg",
+      "/carpet-rolls/rolls-01.jpg",
+      "/carpet-rolls/rolls-02.jpg",
+      "/carpet-rolls/rolls-03.jpg",
+      "/carpet-rolls/rolls-04.jpg",
+      "/carpet-rolls/rolls-05.jpg",
+      "/carpet-rolls/rolls-06.jpg",
+      "/carpet-rolls/rolls-07.jpg",
+      "/carpet-rolls/rolls-08.jpg",
+      "/carpet-rolls/rolls-09.jpg",
+      "/carpet-rolls/rolls-10.jpg"
     ],
     availableColors: [
       { name: "بيج كلاسيكي", value: "#F5F5DC" },
@@ -729,9 +772,11 @@ export const productsDetails: ProductDetails[] = [
 إذا كنتم تديرون مؤسسة طبية وتبحثون عن أرضية لها، تواصلوا معنا للحصول على عرض سعر مفصل.`,
     metaDescription: "فينيل طبي وأرضيات للمستشفيات والعيادات في الرياض، سهلة التنظيف والتطهير. توريد وتركيب، وعرض سعر على الواتساب.",
     keywords: ["أرضيات مستشفيات", "فلورنج طبي", "أرضيات عيادات", "فينيل طبي"],
+    // The owner's photos and catalogue colours sent 2026-12-17.
     images: [
       "/images/catg/hospital.jpg",
-      "/images/catg/vinylmsagd.webp"
+      "/images/catg/vinylmsagd.webp",
+      "/hospital/corridor-1.jpg"
     ],
     availableColors: [
       { name: "أبيض طبي", value: "#FFFFFF" },
@@ -876,6 +921,7 @@ export const productsDetails: ProductDetails[] = [
 إذا كنتم تريدون إضافة لمسة من الفخامة التركية الأصيلة لمنزلكم، فإن موكيت تركي مشجر هو الخيار الأمثل. تواصلوا معنا الآن لمعاينة المجموعة الكاملة والحصول على استشارة من خبرائنا.`,
     metaDescription: "موكيت تركي مشجر بالرياض بألوان ونقشات متعددة للمجالس وغرف النوم وغرف الضيوف ✓ المعاينة والقياس مجانًا ✓ التركيب بالمتر. أرسل مقاس المكان على الواتساب.",
     keywords: ["موكيت تركي", "موكيت مشجر", "موكيت فاخر", "موكيت أصيل", "سجاد تركي"],
+    // The owner's photos and catalogue colours sent 2026-12-17.
     images: [
       "/images/catg/mokite.jpg",
       "/turky mshager/WhatsApp Image 2025-08-02 at 6.36.14 PM (1).jpeg",
@@ -889,7 +935,11 @@ export const productsDetails: ProductDetails[] = [
       "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM (1).jpeg",
       "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM (2).jpeg",
       "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM (3).jpeg",
-      "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM.jpeg"
+      "/turky mshager/WhatsApp Image 2025-08-02 at 6.39.26 PM.jpeg",
+      "/carpet-rolls/floral-01.jpg",
+      "/carpet-rolls/floral-02.jpg",
+      "/carpet-rolls/floral-03.jpg",
+      "/carpet-rolls/floral-04.jpg"
     ],
     availableColors: [
       { name: "أحمر تركي", value: "#B71C1C" },
@@ -961,6 +1011,14 @@ export const productsDetails: ProductDetails[] = [
 نوفّر ربل الجيم للأندية والصالات والمدارس وغرف الرياضة المنزلية داخل الرياض، ونرتّب التوريد لباقي المناطق حسب الكمية.`,
     metaDescription: "ربل جيم وأرضيات مطاطية للأندية والصالات الرياضية وغرف الرياضة المنزلية بالرياض: بلاطات ورولات مطاط تمتص الصدمات وتخفف الضوضاء، توريد وتركيب.",
     keywords: ["ربل جيم", "ارضيات مطاطية", "بلاط مطاط", "ارضيات جيم", "مطاط جيم", "ارضيات صالات رياضية", "ارضيات نادي رياضي"],
+    // The owner's photos and catalogue colours sent 2026-12-17.
+    videos: [
+      {
+        "file": "playground-rubber",
+        "title": "تركيب أرضية ربل مطاطية في ملعب أطفال",
+        "seconds": 22
+      }
+    ],
     images: [
       "/rubber/gym-1.jpg",
       "/rubber/gym-2.jpg",
@@ -968,7 +1026,8 @@ export const productsDetails: ProductDetails[] = [
       "/rubber/gym-4.jpg",
       "/rubber/gym-5.jpg",
       "/rubber/gym-6.jpg",
-      "/rubber/gym-7.jpg"
+      "/rubber/gym-7.jpg",
+      "/rubber/rubber-tiles-1.jpg"
     ],
     availableColors: [
       { name: "أسود منقط", value: "#263238" },
