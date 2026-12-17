@@ -106,6 +106,24 @@ export const containerSections: ContainerSection[] = [
     ]
   },
   {
+    id: "wall-cladding",
+    title: "تكسيات الجدران والواجهات",
+    items: [
+      {
+        id: "wpc-cladding",
+        name: "خشب بلاستيك WPC وديكنج",
+        image: "/wpc/wpc-1.jpg",
+        href: "/products/wpc-cladding",
+      },
+      {
+        id: "soft-stone",
+        name: "حجر مرن (سوفت ستون)",
+        image: "/soft-stone/soft-stone-1.jpg",
+        href: "/products/soft-stone",
+      },
+    ]
+  },
+  {
     id: "curtains-collection",
     title: "ستائر أنيقة لجميع المساحات",
     items: [

@@ -53,6 +53,13 @@ const PRODUCT_GROUPS = [
     ],
   },
   {
+    label: 'للجدران والواجهات',
+    items: [
+      { name: 'خشب بلاستيك WPC وديكنج', href: '/products/wpc-cladding' },
+      { name: 'حجر مرن (سوفت ستون)', href: '/products/soft-stone' },
+    ],
+  },
+  {
     label: 'للحدائق والأسطح',
     items: [
       { name: 'عشب صناعي', href: '/products/artificial-grass' },

@@ -33,6 +33,8 @@ const Footer = () => {
         { name: "ربل حمامات", href: "/products/bathroom-rubber" },
         { name: "ربل خيل", href: "/products/horse-rubber" },
         { name: "أرضيات فوم", href: "/products/foam-flooring" },
+        { name: "خشب بلاستيك WPC", href: "/products/wpc-cladding" },
+        { name: "حجر مرن", href: "/products/soft-stone" },
         { name: "جميع المنتجات", href: "/products" },
       ]
     },
