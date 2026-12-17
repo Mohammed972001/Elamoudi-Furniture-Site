@@ -189,7 +189,23 @@ export const productsDetails: ProductDetails[] = [
       "/makteb/WhatsApp Image 2025-08-02 at 6.41.45 PM (1).jpeg",
       "/makteb/WhatsApp Image 2025-08-02 at 6.41.45 PM.jpeg",
       "/makteb/WhatsApp Image 2025-08-02 at 6.41.46 PM.jpeg",
-      "/makteb/office-tiles-1.jpg"
+      "/makteb/office-tiles-1.jpg",
+      "/makteb/office-tiles-2.jpg",
+      "/makteb/office-tiles-3.jpg",
+      "/makteb/office-tiles-4.jpg",
+      "/makteb/office-tiles-5.jpg",
+      "/makteb/office-tiles-6.jpg",
+      "/makteb/office-tiles-7.jpg",
+      "/makteb/office-tiles-8.jpg",
+      "/makteb/office-tiles-9.jpg"
+    ],
+    // Stills and the 9s-59s cut of the owner's carpet-tile video, sent 2026-12-17.
+    videos: [
+      {
+        "file": "office-carpet-tiles",
+        "title": "بلاط موكيت 50×50 سم: تركيب بدون غراء وتغيير القطعة لوحدها",
+        "seconds": 50
+      }
     ],
     availableColors: [
       { name: "رمادي مكتبي", value: "#757575" },
