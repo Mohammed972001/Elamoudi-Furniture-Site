@@ -13,6 +13,9 @@ import { articles } from '@/data/articles'
  * - Static pages (about, contact)
  * - All product pages from the products data
  *
+ * Product entries list their photos and videos, so Google Images and video search find the owner's
+ * own pictures (the «صور موكيت» searches) without a page of their own.
+ *
  * lastModified is the date a page's content really changed, never the build date.
  * Bump a page's date here (or `updated` in the products data) when its text changes.
  */
@@ -79,6 +82,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: product.updated,
     changeFrequency: 'weekly' as const,
     priority: 0.8,
+    images: product.images.map((src) => (src.startsWith('http') ? src : `${baseUrl}${encodeURI(src)}`)),
+    videos: product.videos?.map((v) => ({
+      title: v.title,
+      description: `${v.title} من العمودي للمفروشات بالرياض.`,
+      thumbnail_loc: `${baseUrl}/furniture/${v.file}.jpg`,
+      content_loc: `${baseUrl}/furniture/${v.file}.mp4`,
+      duration: v.seconds,
+      publication_date: `${v.uploaded ?? '2026-11-09'}T12:00:00+03:00`,
+    })),
   }))
 
   // Combine all pages

@@ -277,7 +277,7 @@ export default function ProductView({ product }: ProductViewProps) {
                   description: `${v.title} من العمودي للمفروشات بالرياض.`,
                   thumbnailUrl: `${BUSINESS.url}/furniture/${v.file}.jpg`,
                   contentUrl: `${BUSINESS.url}/furniture/${v.file}.mp4`,
-                  uploadDate: '2026-11-09T12:00:00+03:00',
+                  uploadDate: `${v.uploaded ?? '2026-11-09'}T12:00:00+03:00`,
                   duration: `PT${v.seconds}S`,
                   publisher: { '@id': BUSINESS.id },
                 })),

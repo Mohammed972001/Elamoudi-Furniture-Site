@@ -105,6 +105,8 @@ export interface ProductVideo {
   seconds: number;
   /** Shown with sound as the second slide of the photo gallery, instead of in the video section. */
   gallery?: boolean;
+  /** The day the clip went on the site (YYYY-MM-DD). Defaults to 2026-11-09, the first videos. */
+  uploaded?: string;
 }
 
 export interface ProductRoom {
