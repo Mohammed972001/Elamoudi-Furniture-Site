@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/carpets`,
-      lastModified: '2026-11-28',
+      lastModified: '2026-12-19',
       changeFrequency: 'weekly',
       priority: 0.9,
     },

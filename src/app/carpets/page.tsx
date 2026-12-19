@@ -18,7 +18,7 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.elamoudifurnitu
 const priceOf = (id: string) => productsDetails.find((p) => p.id === id)?.price;
 
 const homePrice = priceOf("mokite");
-const metaTitle = "محل موكيت في الرياض | أسعار الموكيت بالمتر وأنواعه مع التركيب";
+const metaTitle = `محل موكيت في الرياض | أسعار الموكيت بالمتر${homePrice ? ` من ${homePrice} ريال` : " وأنواعه مع التركيب"}`;
 const metaDescription = `${homePrice ? `موكيت المنازل من ${homePrice} ريال للمتر` : "أسعار الموكيت بالمتر"}، وموكيت تركي مشجر وموكيت مساجد وبلاط موكيت مكاتب في الرياض. المعاينة والقياس مجانًا، والتركيب بالمتر.`;
 
 export const metadata: Metadata = {
