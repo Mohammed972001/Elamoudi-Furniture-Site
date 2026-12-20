@@ -1,9 +1,10 @@
 import { Search } from 'lucide-react';
 
 // Hidden from 1024 to 1279px: the eight-item menu fills that width, and the box pushed the
-// favourites button off screen. Phones and wide screens keep it.
+// favourites button off screen. Below 640px the shop name takes its place: the box has no search
+// behind it yet, and a phone header has no room for both.
 const SearchBar = () => (
-  <div className="flex-1 min-w-0 max-w-xs lg:hidden xl:block xl:max-w-md mx-4 xl:mx-8">
+  <div className="hidden sm:block flex-1 min-w-0 max-w-xs lg:hidden xl:block xl:max-w-md mx-4 xl:mx-8">
     <div className="relative">
       <label htmlFor="search" className="sr-only text-black ">البحث عن المنتجات</label>
       <input

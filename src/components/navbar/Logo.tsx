@@ -19,11 +19,12 @@ const Logo = () => (
           className="w-full h-full object-contain"
         />
       </div>
-      <div className="hidden sm:flex flex-col leading-none">
-        <span className="text-[10px] lg:text-xs font-semibold tracking-[0.2em] text-carpet-gold">
+      {/* The shop name shows on phones too: Google Ads refused the business name because the page header did not show it. */}
+      <div className="flex flex-col leading-none">
+        <span className="hidden sm:block text-[10px] lg:text-xs font-semibold tracking-[0.2em] text-carpet-gold">
           {APP_CONFIG.SITE_TAGLINE}
         </span>
-        <span className="text-lg lg:text-2xl font-extrabold text-primary group-hover:text-amber-900 transition-colors -mt-0.5">
+        <span className="whitespace-nowrap text-lg lg:text-2xl font-extrabold text-primary group-hover:text-amber-900 transition-colors sm:-mt-0.5">
           {APP_CONFIG.SITE_NAME}
         </span>
       </div>
