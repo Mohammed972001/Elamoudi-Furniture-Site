@@ -7,6 +7,7 @@ import FAQ from "@/components/seo/FAQ";
 import Link from "next/link";
 import SEOContent from "@/components/seo/SEOContent";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
+import CarpetPrices from "@/components/sections/CarpetPrices";
 
 // Re-render every 5 minutes so newly submitted reviews reach the homepage.
 export const revalidate = 300;
@@ -98,7 +99,7 @@ export default function Home() {
           textColor="text-black"
         />
 
-
+        <CarpetPrices />
 
         {/* Internal Links Section - SEO Optimized */}
         <section className="py-12 px-4 bg-gray-50">
