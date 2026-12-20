@@ -50,7 +50,7 @@ const HeroContainer: React.FC<HeroContainerProps> = ({
             ${backgroundColor} 
             rounded-xl overflow-hidden shadow-lg
             flex flex-row-reverse
-            h-[clamp(250px,50vw,400px)]
+            min-h-[clamp(250px,50vw,400px)]
           `}
         >
           {/* Text Content */}
