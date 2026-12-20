@@ -14,6 +14,7 @@ const CAMPAIGN_LABEL: Record<string, string> = {
   office_carpet: 'موكيت المكاتب',
   rubber: 'الربل',
   foam: 'الفوم',
+  mosque_carpet: 'موكيت المساجد',
 };
 
 /** Call once per page load; keeps the ad campaign of the landing URL. */
