@@ -21,6 +21,8 @@ export interface Article {
   /** The answer-first opening, 2–3 sentences. */
   answer: string;
   sections: ArticleSection[];
+  /** Slugs of the articles to read next, shown as cards after the products. */
+  related?: string[];
   /** The GSC or Ads queries the article targets. Not rendered. */
   queries: string[];
   /** The owner's photo only, a path under public/. */

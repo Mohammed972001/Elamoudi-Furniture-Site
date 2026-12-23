@@ -62,6 +62,7 @@ export default async function ArticlePage({ params }: Props) {
 
   const path = `/articles/${article.slug}`;
   const products = linkedProducts(article.sections);
+  const related = (article.related ?? []).flatMap((slug) => getArticle(slug) ?? []);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -154,6 +155,24 @@ export default async function ArticlePage({ params }: Props) {
                       <h3 className="font-bold text-gray-900">{product.label}</h3>
                       <span className="mt-2 text-sm font-semibold text-blue-700">التفاصيل والصور</span>
                     </div>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {related.length > 0 && (
+            <section className="mb-10">
+              <h2 className="text-2xl font-bold text-primary mb-4">اقرأ أيضًا</h2>
+              <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                {related.map((item) => (
+                  <Link
+                    key={item.slug}
+                    href={`/articles/${item.slug}`}
+                    className="group flex flex-col rounded-xl bg-white p-5 shadow-md transition-shadow hover:shadow-xl"
+                  >
+                    <h3 className="flex-1 text-lg font-bold text-gray-900 group-hover:text-blue-700">{item.title}</h3>
+                    <span className="mt-3 text-sm font-semibold text-blue-700">اقرأ المقال</span>
                   </Link>
                 ))}
               </div>
