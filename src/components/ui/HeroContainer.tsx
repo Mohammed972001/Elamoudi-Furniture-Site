@@ -105,7 +105,6 @@ const HeroContainer: React.FC<HeroContainerProps> = ({
                   index === currentIndex ? 'opacity-100 scale-100' : 'opacity-0 scale-105 pointer-events-none'
                 }`}
                 sizes="50vw"
-                priority={index === 0}
               />
             ))}
           </div>

@@ -183,7 +183,7 @@ export default function CarpetsPage() {
           <div className="mx-auto h-1 w-20 rounded bg-blue-600" />
         </div>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {TYPES.map((t) => {
+          {TYPES.map((t, index) => {
             const price = priceOf(t.id);
             return (
               <Link
@@ -197,6 +197,8 @@ export default function CarpetsPage() {
                     alt={t.name}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    // The first card is the largest thing on a phone's first screen.
+                    priority={index === 0}
                     className="object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                   {price && (
