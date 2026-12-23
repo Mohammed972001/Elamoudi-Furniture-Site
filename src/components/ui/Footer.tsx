@@ -97,7 +97,7 @@ const Footer = () => {
                   alt="العمودي للمفروشات" 
                   width={48} 
                   height={48}
-                  className="filter brightness-0 invert"
+                  className="rounded-full"
                 />
               </div>
               <h2 className="text-2xl font-bold">العمودي للمفروشات</h2>
