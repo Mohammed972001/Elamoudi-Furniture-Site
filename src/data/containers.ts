@@ -1,5 +1,7 @@
 import { ContainerSection } from "@/types";
 
+// Card pictures are one AI-made studio set (public/images/cards), by the user's order (2026-12-26).
+// The real photos stay in each product page's gallery.
 export const containerSections: ContainerSection[] = [
   {
     id: "categorys-main",
@@ -8,55 +10,55 @@ export const containerSections: ContainerSection[] = [
       {
         id: "Mosque carpets",
         name: "موكيت مساجد",
-        image: "/images/catg/msaged.jpg",
+        image: "/images/cards/mosque-carpet.webp",
         href: "/products/mosque-carpets",
       },
       {
         id: "office-flooring",
         name: "ارضيات مكتبية",
-        image: "/images/catg/mactbia.webp",
+        image: "/images/cards/office-carpet-tiles.webp",
         href: "/products/office-flooring",
       },
       {
         id: "water-resistant-carpet",
         name: "باركيه ضد الماء",
-        image: "/images/catg/spc.jpg",
+        image: "/images/cards/spc-planks.webp",
         href: "/products/water-resistant-carpet",
       },
       {
         id: "artificial-grass",
         name: "العشب الصناعي",
-        image: "/images/catg/grass.webp",
+        image: "/images/cards/artificial-grass.webp",
         href: "/products/artificial-grass",
       },
       {
         id: "vinyl-roll",
         name: "ارضيات فينيل رول",
-        image: "/images/catg/vinyl-roll.jpg",
+        image: "/images/cards/vinyl-roll.webp",
         href: "/products/vinyl-roll",
       },
       {
         id: "parket",
         name: "ارضيات باركيه",
-        image: "/images/catg/barqya.webp",
+        image: "/images/cards/parquet-planks.webp",
         href: "/products/parket",
       },
       {
         id: "mokite",
         name: "موكيت",
-        image: "/images/catg/mokite.jpg",
+        image: "/images/cards/home-carpet.webp",
         href: "/products/mokite",
       },
       {
         id: "turky-mshager",
         name: "تركي مشجر",
-        image: "/turky mshager/WhatsApp Image 2025-08-02 at 6.36.14 PM (1).jpeg",
+        image: "/images/cards/patterned-carpet.webp",
         href: "/products/turky-mshager",
       },
       {
         id: "hospital-flooring",
         name: "ارضيات مستشفيات",
-        image: "/images/catg/hospital.jpg",
+        image: "/images/cards/hospital-vinyl.webp",
         href: "/products/hospital-flooring",
       },
     ]
@@ -69,13 +71,13 @@ export const containerSections: ContainerSection[] = [
       {
         id: "shlal",
         name: "شلالات ونوافير تنبض بالحياة",
-        image: "/images/catg/shlal.png",
+        image: "/images/cards/waterfall.webp",
         href: "/products/shlal",
       },
       {
         id: "planets",
         name: "زرع منسق وجاهز للتزيين",
-        image: "/images/catg/planets.png",
+        image: "/images/cards/plants.webp",
         href: "/products/planets",
       },
 
@@ -88,19 +90,19 @@ export const containerSections: ContainerSection[] = [
       {
         id: "gym-rubber",
         name: "ربل جيم وصالات رياضية",
-        image: "/rubber/gym-1.jpg",
+        image: "/images/cards/gym-rubber.webp",
         href: "/products/gym-rubber",
       },
       {
         id: "horse-rubber",
         name: "ربل خيل وإسطبلات",
-        image: "/rubber/horse-1.jpg",
+        image: "/images/cards/horse-rubber.webp",
         href: "/products/horse-rubber",
       },
       {
         id: "bathroom-rubber",
         name: "ربل حمامات مانع للانزلاق",
-        image: "/rubber/bath-1.jpg",
+        image: "/images/cards/bathroom-rubber.webp",
         href: "/products/bathroom-rubber",
       },
     ]
@@ -112,13 +114,13 @@ export const containerSections: ContainerSection[] = [
       {
         id: "wpc-cladding",
         name: "خشب بلاستيك WPC وديكنج",
-        image: "/wpc/wpc-1.jpg",
+        image: "/images/cards/wpc-panels.webp",
         href: "/products/wpc-cladding",
       },
       {
         id: "soft-stone",
         name: "حجر مرن (سوفت ستون)",
-        image: "/soft-stone/soft-stone-1.jpg",
+        image: "/images/cards/soft-stone.webp",
         href: "/products/soft-stone",
       },
     ]
@@ -128,10 +130,10 @@ export const containerSections: ContainerSection[] = [
     title: "ستائر أنيقة لجميع المساحات",
     items: [
       {
-        // One real photo for the whole range: the shop has no photo per curtain type yet.
+        // One card for the whole range: the shop has no photo per curtain type yet.
         id: "curtains",
         name: "ستائر للبيوت والمكاتب",
-        image: "/furniture/curtains-a.jpg",
+        image: "/images/cards/curtains.webp",
         href: "/products/curtains",
         description: "تواصل معنا لمعرفة أنواع الستائر وألوانها المتاحة، وأرسل مقاسات النوافذ على الواتساب."
       }
@@ -143,24 +145,24 @@ export const containerSections: ContainerSection[] = [
     title: "كنب ومجالس وستائر",
     items: [
       {
-        // The owner's own photos and videos (2026-11-09). Bedrooms get a card once their photos arrive.
+        // Bedrooms get a card once their photos arrive; the real photos and videos are on the product pages.
         id: "modern-sofas",
         name: "كنب مودرن وزاوية",
-        image: "/furniture/sofa-set-grey-a.jpg",
+        image: "/images/cards/modern-sofa.webp",
         href: "/products/modern-sofas",
         description: "أطقم كنب مودرن وكنب زاوية للصالات والمجالس."
       },
       {
         id: "classic-majlis",
         name: "مجالس كلاسيك",
-        image: "/furniture/majlis-classic-grey-b.jpg",
+        image: "/images/cards/classic-majlis.webp",
         href: "/products/classic-majlis",
         description: "كنب وكراسي بإطارات خشب، ومجالس بيج."
       },
       {
         id: "curtains-home",
         name: "ستائر",
-        image: "/furniture/curtains-a.jpg",
+        image: "/images/cards/curtains.webp",
         href: "/products/curtains",
         description: "ستائر للمجالس وغرف النوم، والقياس مجانًا داخل الرياض."
       }
