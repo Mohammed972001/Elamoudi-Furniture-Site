@@ -101,7 +101,7 @@ export const productsDetails: ProductDetails[] = [
   },
   {
     id: "office-flooring",
-    updated: "2026-12-18",
+    updated: "2026-12-26",
     answer: "موكيت مكاتب وبلاط موكيت مكتبي للمكاتب والشركات في الرياض، نورّده ونركّبه من محلنا في حراج بن قاسم، ونبيع بالجملة. المعاينة والقياس مجانًا داخل الرياض، والتركيب يُحسب بالمتر. أرسل مساحة المكتب وعدد الغرف على الواتساب ليصلك عرض السعر.",
     rooms: [
       {
@@ -197,7 +197,26 @@ export const productsDetails: ProductDetails[] = [
       "/makteb/office-tiles-6.jpg",
       "/makteb/office-tiles-7.jpg",
       "/makteb/office-tiles-8.jpg",
-      "/makteb/office-tiles-9.jpg"
+      "/makteb/office-tiles-9.jpg",
+      // Rooms from the carpet-tile catalogues sent 2026-12-26 (Lume, Altas, Vienna, Velora, Smooth, Spring).
+      "/makteb/carpet-tiles-01.webp",
+      "/makteb/carpet-tiles-02.webp",
+      "/makteb/carpet-tiles-03.webp",
+      "/makteb/carpet-tiles-04.webp",
+      "/makteb/carpet-tiles-05.webp",
+      "/makteb/carpet-tiles-06.webp",
+      "/makteb/carpet-tiles-07.webp",
+      "/makteb/carpet-tiles-08.webp",
+      "/makteb/carpet-tiles-09.webp",
+      "/makteb/carpet-tiles-10.webp",
+      "/makteb/carpet-tiles-11.webp",
+      "/makteb/carpet-tiles-12.webp",
+      "/makteb/carpet-tiles-13.webp",
+      "/makteb/carpet-tiles-14.webp",
+      "/makteb/carpet-tiles-15.webp",
+      "/makteb/carpet-tiles-16.webp",
+      "/makteb/carpet-tiles-17.webp",
+      "/makteb/carpet-tiles-18.webp"
     ],
     // Stills and the 9s-59s cut of the owner's carpet-tile video (sent 2026-12-17), shown with sound in the gallery.
     videos: [
@@ -224,7 +243,7 @@ export const productsDetails: ProductDetails[] = [
   },
   {
     id: "water-resistant-carpet",
-    updated: "2026-12-11",
+    updated: "2026-12-26",
     articles: ["باركيه-للحمامات-والمطابخ"],
     title: "باركيه ضد الماء - مقاوم للرطوبة والماء",
     description: "باركيه عالي الجودة مقاوم للماء والرطوبة، مثالي للحمامات والمطابخ والمناطق المعرضة للماء. يجمع بين جمال الخشب ومقاومة الماء.",
@@ -256,7 +275,17 @@ export const productsDetails: ProductDetails[] = [
     images: [
       "/images/catg/spc.jpg",
       "/braqiee/WhatsApp Image 2025-08-02 at 6.34.33 PM (1).jpeg",
-      "/braqiee/WhatsApp Image 2025-08-02 at 6.34.33 PM.jpeg"
+      "/braqiee/WhatsApp Image 2025-08-02 at 6.34.33 PM.jpeg",
+      // The nine colours of the SPC catalogue sent 2026-12-26.
+      "/parket/spc-room-01.webp",
+      "/parket/spc-room-02.webp",
+      "/parket/spc-room-03.webp",
+      "/parket/spc-room-04.webp",
+      "/parket/spc-room-05.webp",
+      "/parket/spc-room-06.webp",
+      "/parket/spc-room-07.webp",
+      "/parket/spc-room-08.webp",
+      "/parket/spc-room-09.webp"
     ],
     availableColors: [
       { name: "خشب بلوط", value: "#8D6E63" },
@@ -448,7 +477,7 @@ export const productsDetails: ProductDetails[] = [
   },
   {
     id: "parket",
-    updated: "2026-12-17",
+    updated: "2026-12-26",
     articles: ["باركيه-للحمامات-والمطابخ"],
     answer: "نورّد أرضيات الباركيه بكل أنواعها ونركّبها في الرياض، ونركّب أيضًا الباركيه الذي اشتريته من مكان آخر. المعاينة والقياس مجانًا، والتركيب يُحسب بالمتر، وتركيب الشقة العادية يستغرق يومًا. أرسل مساحة المكان وصوره على الواتساب ليصلك عرض السعر.",
     rooms: [
@@ -569,7 +598,20 @@ export const productsDetails: ProductDetails[] = [
       "/parket/herringbone-06.jpg",
       "/parket/herringbone-07.jpg",
       "/parket/herringbone-08.jpg",
-      "/parket/herringbone-09.jpg"
+      "/parket/herringbone-09.jpg",
+      // The twelve colours of the laminate catalogue sent 2026-12-26.
+      "/parket/laminate-room-01.webp",
+      "/parket/laminate-room-02.webp",
+      "/parket/laminate-room-03.webp",
+      "/parket/laminate-room-04.webp",
+      "/parket/laminate-room-05.webp",
+      "/parket/laminate-room-06.webp",
+      "/parket/laminate-room-07.webp",
+      "/parket/laminate-room-08.webp",
+      "/parket/laminate-room-09.webp",
+      "/parket/laminate-room-10.webp",
+      "/parket/laminate-room-11.webp",
+      "/parket/laminate-room-12.webp"
     ],
     availableColors: [
       { name: "بلوط ذهبي", value: "#D4A574" },
