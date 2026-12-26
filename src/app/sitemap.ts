@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { productsDetails } from '@/data/products'
 import { articles } from '@/data/articles'
+import { catalogCover, catalogs } from '@/data/catalogs'
 
 /**
  * Dynamic Sitemap Generator for Al-Amoudi Furniture
@@ -28,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
-      lastModified: '2026-12-20',
+      lastModified: '2026-12-26',
       changeFrequency: 'daily',
       priority: 1.0,
     },
@@ -43,6 +44,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-12-19',
       changeFrequency: 'weekly',
       priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/catalogs`,
+      lastModified: '2026-12-26',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      images: catalogs.map((c) => `${baseUrl}${catalogCover(c)}`),
     },
     {
       url: `${baseUrl}/furniture`,

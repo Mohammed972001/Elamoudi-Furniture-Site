@@ -8,6 +8,8 @@ import Link from "next/link";
 import SEOContent from "@/components/seo/SEOContent";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import CarpetPrices from "@/components/sections/CarpetPrices";
+import CatalogShelf from "@/components/catalogs/CatalogShelf";
+import { catalogs } from "@/data/catalogs";
 
 // Re-render every 5 minutes so newly submitted reviews reach the homepage.
 export const revalidate = 300;
@@ -79,6 +81,22 @@ export default function Home() {
           backgroundColor="bg-[#EAE4D8]"
           textColor="text-black"
         />
+
+        {/* The shop's catalogues: browse here, or download the PDF */}
+        <section className="py-12 px-4">
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-6 flex items-end justify-between gap-4">
+              <div>
+                <h2 className="text-2xl font-bold text-primary md:text-3xl">الكتالوجات</h2>
+                <p className="mt-2 leading-relaxed text-gray-700">ألوان وأكواد بلاط الموكيت والباركيه. تصفّحها هنا أو حمّلها PDF.</p>
+              </div>
+              <Link href="/catalogs" className="shrink-0 font-semibold text-primary hover:underline">
+                عرض الكل
+              </Link>
+            </div>
+            <CatalogShelf items={catalogs} layout="row" />
+          </div>
+        </section>
 
         {containerSections.filter((s) => s.id === "garden-services" || s.id === "rubber-flooring" || s.id === "wall-cladding" || s.id === "home-furniture").map((section) => (
           <ContainerSection

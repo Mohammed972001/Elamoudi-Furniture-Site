@@ -10,6 +10,7 @@ export const NAVIGATION_ITEMS: NavigationItem[] = [
   { name: 'الفينيل', href: '/products/vinyl-roll', ariaLabel: 'أرضيات الفينيل' },
   { name: 'الكنب والمجالس', href: '/furniture', ariaLabel: 'الكنب والمجالس والستائر' },
   { name: 'العشب الصناعي', href: '/products/artificial-grass', ariaLabel: 'العشب الصناعي' },
+  { name: 'الكتالوجات', href: '/catalogs', ariaLabel: 'كتالوجات الموكيت والباركيه' },
   ...(hasArticles ? [{ name: 'مقالات', href: '/articles', ariaLabel: 'مقالات' }] : []),
   { name: 'تواصل معنا', href: '/contact', ariaLabel: 'تواصل معنا' },
 ];

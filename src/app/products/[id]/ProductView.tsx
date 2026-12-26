@@ -3,12 +3,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { FaWhatsapp, FaPhone, FaChevronLeft, FaChevronRight, FaMapMarkerAlt, FaPlay } from 'react-icons/fa';
+import { FaBookOpen, FaWhatsapp, FaPhone, FaChevronLeft, FaChevronRight, FaMapMarkerAlt, FaPlay } from 'react-icons/fa';
 import { ProductDetails } from "@/types";
 import SEOContent from "@/components/seo/SEOContent";
 import FAQ from "@/components/seo/FAQ";
 import VideoCard from "@/components/ui/VideoCard";
 import GalleryVideo from "@/components/ui/GalleryVideo";
+import CatalogShelf from "@/components/catalogs/CatalogShelf";
+import { catalogsFor } from "@/data/catalogs";
 import { BUSINESS } from "@/constants/business";
 import { reportContact } from "@/constants/conversions";
 import { withAdSource } from "@/constants/adSource";
@@ -24,6 +26,7 @@ export default function ProductView({ product }: ProductViewProps) {
   const [isZoomed, setIsZoomed] = useState(false);
   const [zoomPosition, setZoomPosition] = useState({ x: 0, y: 0 });
   const hasImages = product.images.length > 0;
+  const catalogs = catalogsFor(product.id);
   const galleryVideos = product.videos?.filter((v) => v.gallery) ?? [];
   const sectionVideos = product.videos?.filter((v) => !v.gallery) ?? [];
   // Gallery videos go right after the main photo, so the page still opens on a photo.
@@ -238,6 +241,16 @@ export default function ProductView({ product }: ProductViewProps) {
                 ))}
               </div>
             )}
+
+            {catalogs.length > 0 && (
+              <a
+                href="#catalogs"
+                className="flex items-center justify-center gap-2 rounded-lg border border-primary bg-white px-4 py-3 font-semibold text-primary hover:bg-[#FCF9F3]"
+              >
+                <FaBookOpen className="h-4 w-4" />
+                {catalogs.length > 1 ? `تصفّح كتالوجات الألوان (${catalogs.length})` : 'تصفّح كتالوج الألوان'}
+              </a>
+            )}
           </div>
           )}
 
@@ -284,6 +297,20 @@ export default function ProductView({ product }: ProductViewProps) {
               }),
             }}
           />
+        )}
+
+        {catalogs.length > 0 && (
+          <section id="catalogs" className="mt-10 scroll-mt-24">
+            <div className="mb-6 flex items-end justify-between gap-4">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
+                {catalogs.length > 1 ? 'كتالوجات الألوان والمواصفات' : 'كتالوج الألوان والمواصفات'}
+              </h2>
+              <Link href="/catalogs" className="shrink-0 font-semibold text-primary hover:underline">
+                كل الكتالوجات
+              </Link>
+            </div>
+            <CatalogShelf items={catalogs} layout="row" />
+          </section>
         )}
 
         {sectionVideos.length > 0 && (

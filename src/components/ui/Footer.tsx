@@ -35,6 +35,7 @@ const Footer = () => {
         { name: "أرضيات فوم", href: "/products/foam-flooring" },
         { name: "خشب بلاستيك WPC", href: "/products/wpc-cladding" },
         { name: "حجر مرن", href: "/products/soft-stone" },
+        { name: "الكتالوجات", href: "/catalogs" },
         { name: "جميع المنتجات", href: "/products" },
       ]
     },
