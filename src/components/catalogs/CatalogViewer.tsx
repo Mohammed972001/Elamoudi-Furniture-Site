@@ -68,6 +68,10 @@ export default function CatalogViewer({ catalog, onClose }: { catalog: Catalog; 
           <div ref={strip} onScroll={onScroll} dir="rtl" className="flex h-full snap-x snap-mandatory overflow-x-auto [scrollbar-width:none]">
             {Array.from({ length: catalog.pages }, (_, i) => (
               <div key={i} className="relative h-full w-full shrink-0 snap-center">
+                {/* Sits behind the picture, so a slow connection does not show an empty screen. */}
+                <span aria-hidden="true" className="absolute inset-0 grid place-items-center text-sm text-white/70">
+                  جارٍ تحميل الصفحة…
+                </span>
                 <Image
                   src={catalogPage(catalog, i + 1)}
                   alt={`كتالوج ${catalog.name}، صفحة ${i + 1}`}
