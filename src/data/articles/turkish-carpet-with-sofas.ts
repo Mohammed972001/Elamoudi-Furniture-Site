@@ -72,6 +72,7 @@ export const turkishCarpetWithSofas: Article = {
       ],
     },
   ],
+  related: ['تركيب-الموكيت-في-الرياض'],
   queries: ['موكيت تركي', 'موكيت مشجر', 'موكيت تركي مشجر', 'الوان موكيت مشجر', 'موكيت مجالس'],
   published: '2026-11-19',
   updated: '2026-11-19',

@@ -79,6 +79,7 @@ export const carpetInstallationRiyadh: Article = {
       productLinks: [{ id: 'mokite', label: 'موكيت المنازل' }],
     },
   ],
+  related: ['تنسيق-الموكيت-المشجر-مع-الكنب'],
   queries: ['فني تركيب موكيت بالرياض', 'تركيب موكيت', 'سعر تركيب موكيت', 'سعر تركيب موكيت غرف النوم الرياض', 'تركيب موكيت الرياض'],
   published: '2026-11-19',
   updated: '2026-11-19',
