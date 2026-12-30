@@ -70,6 +70,14 @@ const TYPES = [
   },
 ];
 
+/** The comparison table. Every cell restates what the product pages already say; prices come from the data. */
+const COMPARE = [
+  { id: "mokite", name: "موكيت المنازل", form: "يغطي الغرفة من الجدار إلى الجدار", place: "غرف النوم والصالات والممرات" },
+  { id: "turky-mshager", name: "موكيت تركي مشجر", form: "نقوش مشجرة بألوان متعددة", place: "المجالس وغرف الضيوف" },
+  { id: "mosque-carpets", name: "موكيت المساجد", form: "يُباع بالمتر، وبالجملة حسب المساحة", place: "المساجد والمصليات" },
+  { id: "office-flooring", name: "بلاط موكيت المكاتب", form: "مربعات 50×50 سم، وتُغيَّر القطعة وحدها", place: "المكاتب والشركات" },
+];
+
 const PLACES = [
   {
     name: "المجالس وغرف الضيوف",
@@ -218,6 +226,47 @@ export default function CarpetsPage() {
             );
           })}
         </div>
+      </section>
+
+      <section className="mt-16">
+        <div className="mb-8 text-center">
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">مقارنة أنواع الموكيت وسعر المتر</h2>
+          <div className="mx-auto h-1 w-20 rounded bg-blue-600" />
+        </div>
+        <div className="overflow-x-auto rounded-xl bg-white shadow-sm">
+          <table className="w-full min-w-[36rem] text-right text-gray-700">
+            <thead className="bg-gray-50 text-gray-900">
+              <tr>
+                <th scope="col" className="p-4 font-semibold">النوع</th>
+                <th scope="col" className="p-4 font-semibold">سعر المتر المربع</th>
+                <th scope="col" className="p-4 font-semibold">المكان المناسب</th>
+                <th scope="col" className="p-4 font-semibold">ما يميّزه</th>
+              </tr>
+            </thead>
+            <tbody>
+              {COMPARE.map((row) => {
+                const price = priceOf(row.id);
+                return (
+                  <tr key={row.id} className="border-t border-gray-100">
+                    <th scope="row" className="p-4 font-semibold">
+                      <Link href={`/products/${row.id}`} className="text-primary hover:underline">{row.name}</Link>
+                    </th>
+                    <td className="p-4">{price ? `يبدأ من ${price} ريال` : "حسب النقشة"}</td>
+                    <td className="p-4">{row.place}</td>
+                    <td className="p-4">{row.form}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-6 text-center text-gray-700 leading-loose">
+          السعر النهائي حسب النوع والمساحة، والتركيب يُحسب بالمتر. شاهد ألوان بلاط الموكيت في{" "}
+          <Link href="/catalogs" className="font-semibold text-primary hover:underline">الكتالوجات</Link>، واقرأ{" "}
+          <Link href="/articles/تركيب-الموكيت-في-الرياض" className="font-semibold text-primary hover:underline">
+            خطوات تركيب الموكيت ومدته
+          </Link>.
+        </p>
       </section>
 
       <section className="mt-16">
