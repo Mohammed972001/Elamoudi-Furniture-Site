@@ -12,6 +12,8 @@ export default function robots(): MetadataRoute.Robots {
 
   return {
     rules: [
+      // GPTBot only collects training data. ChatGPT's search crawler stays allowed so it can read the noindex (worker.mjs).
+      { userAgent: 'GPTBot', disallow: '/' },
       {
         userAgent: '*',
         allow: [

@@ -37,8 +37,18 @@ async function video(request, env) {
   return new Response(body.slice(start, end + 1), { status: 206, headers: out });
 }
 
+// ChatGPT must not show the site (the user, 2027-01-02). Its crawlers, and the fetch it makes when someone pastes a link,
+// get an empty page that says noindex. They are not blocked in robots.txt: OpenAI may still list the link and title of a
+// page it can't open, and drops both only when it reads the noindex. https://help.openai.com/en/articles/12627856
+const CHATGPT = /GPTBot|OAI-SearchBot|ChatGPT-User/i;
+const hidden = () =>
+  new Response('<!doctype html><html><head><meta name="robots" content="noindex, nofollow"><title></title></head><body></body></html>', {
+    headers: { "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store" },
+  });
+
 const worker = {
   async fetch(request, env, ctx) {
+    if (CHATGPT.test(request.headers.get("User-Agent") ?? "") && new URL(request.url).pathname !== "/robots.txt") return hidden();
     if (/^(GET|HEAD)$/.test(request.method) && new URL(request.url).pathname.endsWith(".mp4")) {
       const found = await video(request, env);
       if (found) return found;
