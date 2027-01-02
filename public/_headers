@@ -1,7 +1,10 @@
 /_next/static/*
   Cache-Control: public,max-age=31536000,immutable
 
-# Catalogue PDFs and their page pictures: versioned names; search results should lead to /catalogs instead.
+# Pictures, videos and files stay out of search results like the pages (the user, 2027-01-02; see src/app/layout.tsx).
+/*
+  X-Robots-Tag: noindex
+
+# Catalogue PDFs and their page pictures: versioned names.
 /catalog-files/*
   Cache-Control: public,max-age=31536000,immutable
-  X-Robots-Tag: noindex

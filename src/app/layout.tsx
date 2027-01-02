@@ -84,17 +84,13 @@ export const metadata: Metadata = {
     images: ['/og-image.jpg'],
   },
 
-  // Robots
+  // Robots: the whole site is kept out of search results by the user's order (2027-01-02).
+  // The same rule is sent as a header (next.config.ts, public/_headers). robots.txt must stay open,
+  // or Google can't read this rule and the pages stay listed.
   robots: {
-    index: true,
+    index: false,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
+    googleBot: { index: false, follow: true },
   },
 
   // Tab, Apple and Google icons come from src/app/favicon.ico, icon.png and apple-icon.png

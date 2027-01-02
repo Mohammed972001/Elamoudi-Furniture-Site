@@ -85,6 +85,11 @@ const nextConfig: NextConfig = {
             key: 'Referrer-Policy',
             value: 'origin-when-cross-origin',
           },
+          // Keeps every page out of search results (the user, 2027-01-02); see src/app/layout.tsx.
+          {
+            key: 'X-Robots-Tag',
+            value: 'noindex',
+          },
         ],
       },
     ];
